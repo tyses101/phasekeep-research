@@ -44,6 +44,12 @@ DDQT means Demand-Driven Quantum Threading. This checkpoint explores it as a dem
 
 Neither name establishes a new physical mechanism. The research question is whether computational context identifies trajectories with measurable practical benefits. CT retains its established registry expansion, **Controlled Transformation**. The supplied brief's “Coherent Transformation” is recorded as a naming conflict, not adopted as a replacement. HDOC, PAC, CQR, QDE, QIJ, PMOT, PK-M, PK-E, PK-LMI, PKC and AIS retain their existing meanings. No HIVE branch is renamed or newly defined here; missing source definitions remain unresolved.
 
+### QDE and holonomic computation: related, not equivalent
+
+Owner clarification during consolidation: QDE (Quantum Dimensional Environment) describes the broader environment of encoded states, relationships, interactions and evolution. Holonomic computation supplies an established mathematical mechanism relevant to navigating and transforming encoded subspaces within such a description. QDE is not mathematically equivalent to holonomic computation, and not every evolution described by QDE is holonomic. This connects the research direction without asserting a new mechanism or an established implementation.
+
+Registry decision: **QDE is a Historical descriptive framework.** Its original identifier and definition are retained. Future development prioritizes established mathematical terminology: holonomic computation is an active foundation for DDQT-NIO, and Grassmannians describe evolving encoded subspaces. This is conceptual convergence, not a retroactive renaming of historical research.
+
 ## Two physical investigations, separate evidence
 
 Driven-dark transport uses coherent Hamiltonians and dark eigenspaces, with relative amplitude and phase control. Finite-time leakage, spontaneous emission and valid adiabatic or nonadiabatic protocols must be checked. Dissipative navigation uses collective decay and changing protected subspaces, including dissipative Zeno confinement competing with independent loss. Evidence from either mechanism cannot automatically validate the other. Existing reported and reproduced results, including negative findings, remain in the [hybrid checkpoint](hybrid-atomic-2026-11-28.md).
