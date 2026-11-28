@@ -1,0 +1,494 @@
+{
+  "snapshot": "2026-11-28",
+  "chapters": [
+    {
+      "id": "00-start-here",
+      "title": "Start Here",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/00-start-here.html",
+      "markdown": "library/markdown/00-start-here.md",
+      "historical": true
+    },
+    {
+      "id": "00b-first-words",
+      "title": "First Words",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/00b-first-words.html",
+      "markdown": "library/markdown/00b-first-words.md",
+      "historical": true
+    },
+    {
+      "id": "01-light",
+      "title": "Light, Waves and Photons",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/01-light.html",
+      "markdown": "library/markdown/01-light.md",
+      "historical": true
+    },
+    {
+      "id": "02-quantum-states",
+      "title": "States, Measurement and Why Reading Is Hard",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/02-quantum-states.html",
+      "markdown": "library/markdown/02-quantum-states.md",
+      "historical": true
+    },
+    {
+      "id": "03-encoding-axies",
+      "title": "Encoding Axies and the Tetragon",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/03-encoding-axies.html",
+      "markdown": "library/markdown/03-encoding-axies.md",
+      "historical": true
+    },
+    {
+      "id": "04-geometric-encoding",
+      "title": "Geometric Encoding",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/04-geometric-encoding.html",
+      "markdown": "library/markdown/04-geometric-encoding.md",
+      "historical": true
+    },
+    {
+      "id": "05-controlled-transformations",
+      "title": "Controlled Transformations",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/05-controlled-transformations.html",
+      "markdown": "library/markdown/05-controlled-transformations.md",
+      "historical": true
+    },
+    {
+      "id": "06-two-photons",
+      "title": "Two Photons: Making Light Interact",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/06-two-photons.html",
+      "markdown": "library/markdown/06-two-photons.md",
+      "historical": true
+    },
+    {
+      "id": "07-buddy-checks",
+      "title": "The Buddy System and Buddy Checks",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/07-buddy-checks.html",
+      "markdown": "library/markdown/07-buddy-checks.md",
+      "historical": true
+    },
+    {
+      "id": "08-memory-and-loss",
+      "title": "Memory, Loss and Survival",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/08-memory-and-loss.html",
+      "markdown": "library/markdown/08-memory-and-loss.md",
+      "historical": true
+    },
+    {
+      "id": "09-research-lab",
+      "title": "The Research Lab",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/09-research-lab.html",
+      "markdown": "library/markdown/09-research-lab.md",
+      "historical": true
+    },
+    {
+      "id": "10-intelligent-registers",
+      "title": "Intelligent Registers",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/10-intelligent-registers.html",
+      "markdown": "library/markdown/10-intelligent-registers.md",
+      "historical": true
+    },
+    {
+      "id": "11-experiments",
+      "title": "Experiments, Open Questions and Contributing",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/11-experiments.html",
+      "markdown": "library/markdown/11-experiments.md",
+      "historical": true
+    },
+    {
+      "id": "12-journey",
+      "title": "One Photon's Journey",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/12-journey.html",
+      "markdown": "library/markdown/12-journey.md",
+      "historical": true
+    },
+    {
+      "id": "13-wider-field",
+      "title": "The Wider Field",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/13-wider-field.html",
+      "markdown": "library/markdown/13-wider-field.md",
+      "historical": true
+    },
+    {
+      "id": "14-workbook",
+      "title": "Workbook and Code",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/14-workbook.html",
+      "markdown": "library/markdown/14-workbook.md",
+      "historical": true
+    },
+    {
+      "id": "A1-glossary",
+      "title": "Glossary",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/A1-glossary.html",
+      "markdown": "library/markdown/A1-glossary.md",
+      "historical": true
+    },
+    {
+      "id": "A2-ledger",
+      "title": "The Ledger of Numbers",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/A2-ledger.html",
+      "markdown": "library/markdown/A2-ledger.md",
+      "historical": true
+    },
+    {
+      "id": "A3-sources",
+      "title": "Sources and Read Status",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/A3-sources.html",
+      "markdown": "library/markdown/A3-sources.md",
+      "historical": true
+    },
+    {
+      "id": "A4-math-refresher",
+      "title": "Math Refresher",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/A4-math-refresher.html",
+      "markdown": "library/markdown/A4-math-refresher.md",
+      "historical": true
+    },
+    {
+      "id": "A5-faq",
+      "title": "Questions and Misconceptions",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/A5-faq.html",
+      "markdown": "library/markdown/A5-faq.md",
+      "historical": true
+    },
+    {
+      "id": "A6-edition-notes",
+      "title": "Edition Notes",
+      "group": "Edition 03 · Revision H (frozen)",
+      "html": "library/A6-edition-notes.html",
+      "markdown": "library/markdown/A6-edition-notes.md",
+      "historical": true
+    },
+    {
+      "id": "15-relationships",
+      "title": "Relationships Between Properties",
+      "group": "Edition 04 · preserved snapshot",
+      "html": "library-edition-04/15-relationships.html",
+      "markdown": "library-edition-04/markdown/15-relationships.md",
+      "historical": true
+    },
+    {
+      "id": "16-lights-many-handles",
+      "title": "Light's Many Handles",
+      "group": "Edition 04 · preserved snapshot",
+      "html": "library-edition-04/16-lights-many-handles.html",
+      "markdown": "library-edition-04/markdown/16-lights-many-handles.md",
+      "historical": true
+    },
+    {
+      "id": "17-from-light-to-atoms",
+      "title": "From Light to Atoms",
+      "group": "Edition 04 · preserved snapshot",
+      "html": "library-edition-04/17-from-light-to-atoms.html",
+      "markdown": "library-edition-04/markdown/17-from-light-to-atoms.md",
+      "historical": true
+    },
+    {
+      "id": "18-four-atom-ring",
+      "title": "The Four-Atom Ring",
+      "group": "Edition 04 · preserved snapshot",
+      "html": "library-edition-04/18-four-atom-ring.html",
+      "markdown": "library-edition-04/markdown/18-four-atom-ring.md",
+      "historical": true
+    },
+    {
+      "id": "19-making-registers-talk",
+      "title": "Making Registers Talk",
+      "group": "Edition 04 · preserved snapshot",
+      "html": "library-edition-04/19-making-registers-talk.html",
+      "markdown": "library-edition-04/markdown/19-making-registers-talk.md",
+      "historical": true
+    },
+    {
+      "id": "20-when-things-go-wrong",
+      "title": "When Things Go Wrong",
+      "group": "Edition 04 · preserved snapshot",
+      "html": "library-edition-04/20-when-things-go-wrong.html",
+      "markdown": "library-edition-04/markdown/20-when-things-go-wrong.md",
+      "historical": true
+    },
+    {
+      "id": "21-checking-without-breaking-2",
+      "title": "Checking Without Breaking, Part 2",
+      "group": "Edition 04 · preserved snapshot",
+      "html": "library-edition-04/21-checking-without-breaking-2.html",
+      "markdown": "library-edition-04/markdown/21-checking-without-breaking-2.md",
+      "historical": true
+    },
+    {
+      "id": "22-which-machine",
+      "title": "Which Machine Could Build It?",
+      "group": "Edition 04 · preserved snapshot",
+      "html": "library-edition-04/22-which-machine.html",
+      "markdown": "library-edition-04/markdown/22-which-machine.md",
+      "historical": true
+    },
+    {
+      "id": "23-workbook-2",
+      "title": "Workbook II and Code",
+      "group": "Edition 04 · preserved snapshot",
+      "html": "library-edition-04/23-workbook-2.html",
+      "markdown": "library-edition-04/markdown/23-workbook-2.md",
+      "historical": true
+    },
+    {
+      "id": "A7-glossary-additions",
+      "title": "Glossary Additions",
+      "group": "Edition 04 · preserved snapshot",
+      "html": "library-edition-04/A7-glossary-additions.html",
+      "markdown": "library-edition-04/markdown/A7-glossary-additions.md",
+      "historical": true
+    },
+    {
+      "id": "A8-ledger-additions",
+      "title": "Ledger Additions",
+      "group": "Edition 04 · preserved snapshot",
+      "html": "library-edition-04/A8-ledger-additions.html",
+      "markdown": "library-edition-04/markdown/A8-ledger-additions.md",
+      "historical": true
+    },
+    {
+      "id": "A9-sources-additions",
+      "title": "Sources Additions",
+      "group": "Edition 04 · preserved snapshot",
+      "html": "library-edition-04/A9-sources-additions.html",
+      "markdown": "library-edition-04/markdown/A9-sources-additions.md",
+      "historical": true
+    },
+    {
+      "id": "A10-edition-notes",
+      "title": "Edition 04 Notes",
+      "group": "Edition 04 · preserved snapshot",
+      "html": "library-edition-04/A10-edition-notes.html",
+      "markdown": "library-edition-04/markdown/A10-edition-notes.md",
+      "historical": true
+    },
+    {
+      "id": "phasekeep-from-the-beginning",
+      "title": "PhaseKeep from the beginning",
+      "group": "The whole story",
+      "html": "development/phasekeep-from-the-beginning.html",
+      "markdown": "docs/development/phasekeep-from-the-beginning.md",
+      "historical": false
+    },
+    {
+      "id": "register-of-terms",
+      "title": "Consolidated terminology and definitions",
+      "group": "Research reference and working records",
+      "html": "development/register-of-terms.html",
+      "markdown": "docs/development/register-of-terms.md",
+      "historical": false
+    },
+    {
+      "id": "timeline",
+      "title": "Research development timeline",
+      "group": "Research reference and working records",
+      "html": "development/timeline.html",
+      "markdown": "docs/development/timeline.md",
+      "historical": false
+    },
+    {
+      "id": "negative-results",
+      "title": "Negative results",
+      "group": "Research reference and working records",
+      "html": "development/negative-results.html",
+      "markdown": "docs/development/negative-results.md",
+      "historical": false
+    },
+    {
+      "id": "errata",
+      "title": "Corrections and errata",
+      "group": "Research reference and working records",
+      "html": "development/errata.html",
+      "markdown": "docs/development/errata.md",
+      "historical": false
+    },
+    {
+      "id": "open-problems",
+      "title": "Open research questions",
+      "group": "Research reference and working records",
+      "html": "development/open-problems.html",
+      "markdown": "docs/development/open-problems.md",
+      "historical": false
+    },
+    {
+      "id": "reproducibility",
+      "title": "Simulation and reproduction resources",
+      "group": "Research reference and working records",
+      "html": "development/reproducibility.html",
+      "markdown": "docs/development/reproducibility.md",
+      "historical": false
+    },
+    {
+      "id": "literature",
+      "title": "References and verification status",
+      "group": "Research reference and working records",
+      "html": "development/literature.html",
+      "markdown": "docs/development/literature.md",
+      "historical": false
+    },
+    {
+      "id": "hybrid-atomic-2026-11-28",
+      "title": "Hybrid Atomic Registers and Dynamic Protected Geometry",
+      "group": "Post-Edition 04 development",
+      "html": "development/checkpoints/hybrid-atomic-2026-11-28.html",
+      "markdown": "docs/development/checkpoints/hybrid-atomic-2026-11-28.md",
+      "historical": false
+    },
+    {
+      "id": "geometric-computation-2026-11-28",
+      "title": "Geometric Computation and Dynamic Encoding",
+      "group": "Post-Edition 04 development",
+      "html": "development/checkpoints/geometric-computation-2026-11-28.html",
+      "markdown": "docs/development/checkpoints/geometric-computation-2026-11-28.md",
+      "historical": false
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Light, matter and physical properties",
+      "chapters": [
+        "00b-first-words",
+        "01-light",
+        "16-lights-many-handles"
+      ],
+      "status": "Introductory chapters available",
+      "gap": "Add a unified light–matter prerequisite lesson."
+    },
+    {
+      "title": "Waves, polarization, phase and interference",
+      "chapters": [
+        "01-light"
+      ],
+      "labs": [
+        "lab-polarization",
+        "lab-interference"
+      ],
+      "status": "Chapters and interactive labs available",
+      "gap": "Extend treatment of coherence and nonideal optical components."
+    },
+    {
+      "title": "Quantum states and measurement",
+      "chapters": [
+        "02-quantum-states",
+        "A4-math-refresher"
+      ],
+      "status": "Introductory chapters available",
+      "gap": "Future state explorer; not implemented."
+    },
+    {
+      "title": "Qubits, ququarts and multidimensional encoding",
+      "chapters": [
+        "03-encoding-axies",
+        "04-geometric-encoding"
+      ],
+      "status": "Introductory chapters available",
+      "gap": "Separate engineered tensor factors from mode-family labels."
+    },
+    {
+      "title": "Quantum relationships and entanglement",
+      "chapters": [
+        "06-two-photons",
+        "15-relationships"
+      ],
+      "status": "Introductory chapters available",
+      "gap": "Future mixture-versus-entanglement laboratory."
+    },
+    {
+      "title": "Atomic structure and coherent control",
+      "chapters": [
+        "17-from-light-to-atoms",
+        "19-making-registers-talk"
+      ],
+      "status": "Partial: atomic introduction; full control tutorial missing",
+      "gap": "Selection rules, rotating frames and STIRAP prerequisites."
+    },
+    {
+      "title": "Quantum memory and information protection",
+      "chapters": [
+        "08-memory-and-loss",
+        "20-when-things-go-wrong",
+        "21-checking-without-breaking-2"
+      ],
+      "status": "Chapters available; new recoverability detail is technical",
+      "gap": "Teach flagged Kraus maps and untouched-reference tests."
+    },
+    {
+      "title": "Geometry, symmetry and dark subspaces",
+      "chapters": [
+        "18-four-atom-ring",
+        "hybrid-atomic-2026-11-28"
+      ],
+      "status": "Partial: book introduction and technical checkpoint",
+      "gap": "Projectors, rank/nullity and coherent versus dissipative dark spaces."
+    },
+    {
+      "title": "Berry phase and holonomic computation",
+      "chapters": [
+        "geometric-computation-2026-11-28"
+      ],
+      "status": "Partial: technical foundation; no complete beginner chapter",
+      "gap": "Accessible geometric-phase lesson and reviewed parallel-transport analogy."
+    },
+    {
+      "title": "Dynamic encoding geometry",
+      "chapters": [
+        "hybrid-atomic-2026-11-28",
+        "geometric-computation-2026-11-28"
+      ],
+      "status": "Partial: working research only",
+      "gap": "Grassmannians, moving frames, endpoint maps and gauge dependence."
+    },
+    {
+      "title": "PhaseKeep architecture and DDQT",
+      "chapters": [
+        "10-intelligent-registers",
+        "register-of-terms",
+        "geometric-computation-2026-11-28"
+      ],
+      "status": "Partial: historical architecture and current proposals",
+      "gap": "Teach NEO/NIO without overwriting historical DDQT or CT definitions."
+    },
+    {
+      "title": "Experimental research and unresolved questions",
+      "chapters": [
+        "11-experiments",
+        "22-which-machine",
+        "23-workbook-2",
+        "open-problems",
+        "reproducibility"
+      ],
+      "status": "Research resources available; no hardware validation",
+      "gap": "Matched-control benchmark remains proposed; no fictional performance examples."
+    }
+  ],
+  "evidence_labels": {
+    "ESTABLISHED": "Supported scientific foundations; not a PhaseKeep discovery.",
+    "REPORTED": "A source or contributor reports it; read the reproduction scope.",
+    "DERIVED": "A mathematical result under stated assumptions.",
+    "SIMULATED": "A numerical model result, not hardware validation.",
+    "ASSUMED": "An input or modeling choice, not a measurement.",
+    "PROPOSED": "An idea or design awaiting a test.",
+    "MEASURED": "A hardware measurement. None claimed for PhaseKeep.",
+    "UNVERIFIED": "A claim not yet checked to the required standard.",
+    "BLOCKED": "Progress requires a missing source, parameter or capability."
+  }
+}

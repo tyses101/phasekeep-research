@@ -34,6 +34,14 @@ We question not to dismiss established science, but to discover what more it may
 
 ## Start reading
 
+**[Open the interactive PhaseKeep reader](https://tyses101.github.io/phasekeep-research/reader.html#discover)** — a new Start Here for the full journey, from light to atomic registers and geometric control.
+
+[Discover](https://tyses101.github.io/phasekeep-research/reader.html#discover) · [Learn](https://tyses101.github.io/phasekeep-research/reader.html#learn) · [Explore](https://tyses101.github.io/phasekeep-research/reader.html#explore) · [Investigate](https://tyses101.github.io/phasekeep-research/reader.html#investigate) · [Library](https://tyses101.github.io/phasekeep-research/reader.html#library)
+
+Try the [polarization lab](https://tyses101.github.io/phasekeep-research/reader.html#lab-polarization) and [interference lab](https://tyses101.github.io/phasekeep-research/reader.html#lab-interference). Twelve learning levels connect preserved books to current research. Search, bookmarks, completion tracking, themes and text size work locally without accounts. [Content map](reader-content-map.json) · [Build instructions and writing handoff](reader-handoff.md).
+
+Latest checkpoint: [Geometric computation and dynamic encoding](docs/development/checkpoints/geometric-computation-2026-11-28.md). Council hand derivation remains reported; the matched-control benchmark is proposed, not executed. No new hardware or advantage claim.
+
 Latest working record: [Hybrid atomic registers and dynamic protected geometry](https://tyses101.github.io/phasekeep-research/reader.html#hybrid-atomic-2026-11-28), with recovered source code and explicit verification limits.
 
 **[Start Here: unified research index](https://tyses101.github.io/phasekeep-research/research-index.html)** — searchable contents across both editions, terminology, timeline, corrections and reproduction resources.
