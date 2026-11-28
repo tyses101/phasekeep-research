@@ -1,0 +1,910 @@
+# PHASEKEEP
+## Major Development and Interactive Reader Update
+
+Repository: https://github.com/tyses101/phasekeep-research
+
+Current reader: https://tyses101.github.io/phasekeep-research/reader.html
+
+### 01. Primary directive
+
+PhaseKeep is transitioning toward an interactive educational research environment.
+
+The unified reader is the primary product. The repository, research documents, simulations, development history and existing book series should support that experience.
+
+This update has two major objectives:
+
+A. Consolidate and freeze the latest geometric quantum computation research checkpoint.
+
+B. Substantially redesign the reader into a visually engaging, interactive and progressively structured scientific learning environment.
+
+Do not treat this as a minor documentation update.
+
+Exercise reasonable design autonomy. Inspect the existing implementation, establish a coherent design system, implement functional improvements and validate the resulting experience.
+
+Preserve scientific accuracy, historical integrity, stable identifiers and backward compatibility.
+
+---
+
+# PART A: RESEARCH CONSOLIDATION
+
+### 02. Foundational scientific literature
+
+Integrate the following established scientific foundations into the development material and educational navigation.
+
+**Michael Berry, 1984**
+
+Quantal Phase Factors Accompanying Adiabatic Changes.
+
+DOI: 10.1098/rspa.1984.0023
+
+Cyclic adiabatic evolution can produce an additional geometric phase associated with the trajectory through control parameter space.
+
+**Frank Wilczek and Anthony Zee, 1984**
+
+Appearance of Gauge Structure in Simple Dynamical Systems.
+
+DOI: 10.1103/PhysRevLett.52.2111
+
+Geometric transport within degenerate eigenspaces can produce matrix-valued transformations that need not commute.
+
+**Paolo Zanardi and Mario Rasetti, 1999**
+
+Holonomic Quantum Computation.
+
+arXiv: quant-ph/9904011
+
+Quantum information encoded in degenerate eigenspaces can undergo computational transformations through controlled geometric evolution. Suitable controllability conditions permit universal quantum computation.
+
+**Duan, Cirac and Zoller, 2001**
+
+Geometric Manipulation of Trapped Ions for Quantum Computation.
+
+DOI: 10.1126/science.1061603
+
+Physically motivated geometric quantum gate mechanisms.
+
+**Bergmann, Theuer and Shore, 1998**
+
+Coherent Population Transfer Among Quantum States of Atoms and Molecules.
+
+Reviews of Modern Physics 70, 1003.
+
+DOI: 10.1103/RevModPhys.70.1003
+
+Relevant foundations for STIRAP and coherent dark-state population transfer.
+
+Verify bibliographic metadata against authoritative sources where accessible.
+
+Do not imply that PhaseKeep discovered geometric phases, holonomy, dark-state transport or holonomic quantum computation.
+
+These are established foundations that inform our ongoing investigations.
+
+### 03. Preserve the PhaseKeep research registry
+
+Retain all existing stable research identifiers and their historical definitions.
+
+Particularly relevant to this checkpoint:
+
+- GEA: Geometric Encoding Axies.
+- HDOC: High-Dimensional Orthogonal Configurations.
+- PAC: Property–Action Correlation.
+- CQR: Convergent Quantum Relationships.
+- QDE: Quantum Dimensional Environment.
+- IQA: Integrated Quantum Assurance.
+- DDQT: Demand-Driven Quantum Threading.
+- CT: Coherent Transformation.
+- QIJ: Quantum Interaction Junction.
+- PMOT: Particle-Mediated Optical Transformation.
+- PK-M, PK-E, PK-LMI, PKC, AIS and existing HIVE branches.
+
+Do not silently rename, merge or retire existing research branches.
+
+### 04. DDQT development
+
+DDQT remains a demand-driven computational process rather than a physical register, particle, instruction or conventional scheduler.
+
+Preserve the following provisional distinctions:
+
+**DDQT-NEO**
+
+Navigation Enables Operation.
+
+Coherent configuration evolution establishes a useful encoding or interaction configuration before an operation.
+
+**DDQT-NIO**
+
+Navigation Is Operation.
+
+The trajectory of an encoded subspace itself implements a logical transformation.
+
+Holonomic computation is an established mechanism relevant to DDQT-NIO.
+
+Shelving, coherent state transfer, interaction preparation and related control mechanisms are established relatives of DDQT-NEO.
+
+Neither identifier constitutes evidence of a novel physical mechanism.
+
+The distinctive PhaseKeep investigation concerns whether computational context can determine useful configuration trajectories and whether this produces measurable operational benefits.
+
+### 05. Three interconnected geometric layers
+
+Introduce an educational distinction between:
+
+1. Physical geometry: atomic positions, orbital structure, field orientation, polarization and electromagnetic mode structure.
+2. Encoding geometry: the states and subspaces used to represent quantum information.
+3. Evolution geometry: the trajectories through which encoded configurations change.
+
+The conceptual relationship is:
+
+Physical structure → Accessible interactions → Accessible encoding configurations → Controlled evolution → Logical transformation.
+
+Present this as an explanatory framework under existing GEA and PAC material, not as a newly discovered physical law.
+
+Do not conflate physical spatial coordinates with Hilbert-space dimensions.
+
+### 06. Grassmannian representation
+
+Introduce Grassmannians as mathematical spaces describing the possible placements of fixed-dimensional subspaces within larger vector spaces.
+
+An encoded image may be represented as:
+
+S(t) ∈ Gr(k,n)
+
+This describes a trajectory of k-dimensional subspaces inside an n-dimensional space.
+
+For ideal rank-one driven-dark configurations:
+
+| Configuration | Lower states | Excited states | Dark dimensions |
+|---|---:|---:|---:|
+| Lambda | 2 | 1 | 1 |
+| Tripod | 3 | 1 | 2 |
+| Tetrapod | 4 | 1 | 3 |
+| Five-leg system | 5 | 1 | 4 |
+
+Correct previous tripod/tetrapod terminology errors while preserving historical records.
+
+A five-leg configuration provides a theoretical route to a four-dimensional dark encoding under the stated ideal assumptions. This is not evidence of a physically realized PhaseKeep ququart register.
+
+### 07. Driven-dark and dissipative navigation
+
+Keep these as distinct physical investigations.
+
+Driven-dark navigation:
+
+- Coherent coupling Hamiltonians.
+- Dark eigenspaces.
+- Adiabatic or valid nonadiabatic geometric control.
+- Relative amplitude and phase control.
+- Finite-time leakage and spontaneous emission.
+
+Dissipative navigation:
+
+- Collective decay.
+- Dynamically changing protected subspaces.
+- Dissipative quantum Zeno mechanisms.
+- Competition between collective protection and independent loss.
+
+Preserve previous numerical results, limitations and negative findings.
+
+Do not transfer evidence from one mechanism to the other without justification.
+
+### 08. Final council mathematical contribution
+
+Archive Claude's open-path geometric transport investigation as a hand-derived result requiring independent verification.
+
+Consider a tripod with bright direction:
+
+b(s) = cos(s)|a⟩ + exp(iφ(s)) sin(s)|1⟩
+
+where s progresses from 0 to π/2.
+
+A corresponding dark basis contains:
+
+|0⟩
+
+and
+
+|d(s)⟩ = −sin(s)|a⟩ + exp(iφ(s))cos(s)|1⟩.
+
+The proposed ideal adiabatic transport gives:
+
+|0⟩ → |0⟩
+
+|1⟩ → −exp(−iβ)|a⟩
+
+where:
+
+β = ∫ cos²(s) dφ.
+
+For φ(s) = ks:
+
+β = kπ/4.
+
+The trajectory changes the encoded image from span{|0⟩,|1⟩} to span{|0⟩,|a⟩} while producing a relative phase transformation in physically specified endpoint frames.
+
+Important limitations:
+
+- The example is Abelian.
+- The endpoint logical frame must be physically defined.
+- The ideal result assumes appropriate adiabatic evolution and consistent coupling conventions.
+- Open-path transport does not inherently expand the reachable logical transformation set beyond closed-loop holonomy followed by a reference transfer.
+- Any advantage of combining computation and reconfiguration must therefore be demonstrated through costs, robustness or implementation constraints.
+
+Preserve Claude's structural decomposition, real-coupling restriction and determinant relation in the technical appendix.
+
+Independently check signs, complex conjugation conventions, endpoint frames and gauge dependence before promoting these derivations.
+
+Do not represent the hand derivation as a completed simulation or experiment.
+
+### 09. Final council numerical experiment proposal
+
+Archive Codex's unexecuted experiment design.
+
+Initial encoding:
+
+E₀ = span{|0⟩,|1⟩}
+
+Final encoding:
+
+E₁ = span{|0⟩,|a⟩}
+
+Target:
+
+The same logical phase operation and final encoding across all feasible comparison strategies.
+
+Compare:
+
+- SEP: separate execution and reconfiguration.
+- COMB: combined geometric execution and reconfiguration.
+- B0-u: unrestricted robust optimal control.
+- B0-r: restricted fixed-encoding control, appropriately identified as infeasible for a mandatory relocation task unless augmented.
+
+Use matched control resources, duration, bandwidth, uncertainty and optimization budgets.
+
+Primary metrics:
+
+- Unconditional entanglement fidelity.
+- Final encoding support.
+- Leakage.
+- Integrated excited-state population.
+- Control energy and slew costs.
+- Robust performance under uncertainty.
+- Repeated-cycle performance with explicitly defined return or continuation maps.
+
+The proposed numerical thresholds are illustrative and must not be represented as established physical limits.
+
+Preserve the null hypothesis that unrestricted robust optimal control will generally match or outperform the geometric strategy.
+
+An unrestricted global optimum cannot be surpassed by a strategy contained within its feasible search space. Numerical optimization outcomes must be interpreted accordingly.
+
+Possible practical advantages include calibration burden, optimization complexity, transferability and device-native control constraints.
+
+Status: PROPOSED / NOT EXECUTED.
+
+### 10. Final council physical feasibility contribution
+
+Archive GPT Classic's physical investigation.
+
+Relevant mechanisms:
+
+- Atomic dipole selection rules.
+- Hyperfine and Zeeman structure.
+- Polarization-dependent transitions.
+- Spatially structured optical and microwave fields.
+- Standing waves, cavities and waveguides.
+- Orbital angular momentum and vector beams.
+
+A physical coupling may depend on:
+
+Ωⱼ(r,t) ∝ dₑⱼ · E(r,t)
+
+Physical spatial structure can restrict, correlate or shape the accessible coupling family.
+
+It can also introduce spectator coupling, inhomogeneity, dephasing and calibration difficulties.
+
+Do not imply that physical spatial structure automatically creates new computational capabilities.
+
+An equivalent effective-control model should reproduce the same dynamics when all relevant degrees of freedom and noise are retained. Comparisons should therefore test whether spatial implementation provides meaningful constraints, resources or practical advantages, rather than expect inequivalence between mathematically identical models.
+
+No concrete atomic platform has yet been validated for the proposed PhaseKeep architecture.
+
+### 11. IQA integrity requirements
+
+Preserve full physical branch evaluation.
+
+For flagged branches with unresolved Kraus operators, exact recoverability requires the appropriate quantum error-correction condition:
+
+V†Kᵢ†KⱼV = λᵢⱼI
+
+Input-independent outcome probabilities alone do not establish recoverability.
+
+Evaluate arbitrary logical states, including entanglement with untouched references.
+
+Account for leakage before projection.
+
+Distinguish:
+
+- Conditional fidelity.
+- Unconditional fidelity.
+- Heralded success.
+- Recoverability.
+- Logical-state-dependent failure.
+- Environment distinguishability.
+
+### 12. Research freeze
+
+Create a consolidated development checkpoint containing:
+
+- Established foundations.
+- Latest mathematical derivations.
+- Independent council hypotheses.
+- Disagreements and counterarguments.
+- Proposed experiments.
+- Physical limitations.
+- Open questions.
+- Negative-result criteria.
+- Evidence-status ledger.
+- References to original council material where available.
+
+This is a checkpoint freeze, not the termination of PhaseKeep research.
+
+Do not expand into new research branches during the reader redesign.
+
+Do not silently promote proposed or hand-derived results to verified findings.
+
+---
+
+# PART B: THE NEW PHASEKEEP READER
+
+### 13. Product vision
+
+The reader should feel like a combination of:
+
+- A scientific learning environment.
+- An interactive museum of physics.
+- A digital research library.
+- An accessible technical publication.
+- A transparent open research notebook.
+
+It should not feel like a GitHub README stretched across a browser window.
+
+A visitor should be able to arrive without prior quantum knowledge and progressively understand the concepts motivating PhaseKeep.
+
+Advanced readers should be able to reach equations, simulations, references and research limitations without navigating through excessive introductory material.
+
+### 14. Content inventory before implementation
+
+Inspect the current repository, reader generator, existing reader entries, both book editions, development registers, site assets and validation tools.
+
+The previously verified baseline included:
+
+- 44 reader entries.
+- 98 generated pages.
+- Zero reported validation errors.
+- Frozen Edition 03 Revision H.
+- Frozen Edition 04.
+
+Verify the actual current baseline rather than assuming these numbers remain unchanged.
+
+Create a content mapping manifest.
+
+Identify:
+
+- Existing educational material.
+- Relevant book chapters.
+- Established scientific foundations.
+- PhaseKeep-specific research.
+- Mathematical appendices.
+- Simulations and evidence.
+- Missing prerequisite explanations.
+- Historical material.
+
+Reuse existing authoritative content instead of unnecessarily duplicating it.
+
+### 15. Main navigation architecture
+
+Build five primary sections.
+
+**DISCOVER**
+
+Project introduction, scientific philosophy, motivations, current research status and suggested starting points.
+
+**LEARN**
+
+Progressive educational journey through established physics and quantum information.
+
+**EXPLORE**
+
+PhaseKeep research concepts, architectures, relationships and proposed mechanisms.
+
+**INVESTIGATE**
+
+Mathematical derivations, experiments, simulations, evidence ledgers, negative results and unresolved questions.
+
+**LIBRARY**
+
+Existing book editions, downloadable materials, research references and historical releases.
+
+Keep the unified reader central to all five sections.
+
+Preserve direct links into individual chapters and existing development entries.
+
+### 16. Progressive learning pathway
+
+Organize educational navigation by understanding rather than chronology.
+
+Level 01: Light, matter and physical properties.
+
+Level 02: Waves, polarization, phase and interference.
+
+Level 03: Quantum states and measurement.
+
+Level 04: Qubits, ququarts and multidimensional encoding.
+
+Level 05: Quantum relationships and entanglement.
+
+Level 06: Atomic structure and coherent control.
+
+Level 07: Quantum memory and information protection.
+
+Level 08: Geometry, symmetry and dark subspaces.
+
+Level 09: Berry phase and holonomic computation.
+
+Level 10: Dynamic encoding geometry.
+
+Level 11: PhaseKeep architecture and DDQT.
+
+Level 12: Experimental research and unresolved questions.
+
+Map existing content onto these levels.
+
+Do not fabricate completed educational chapters where content is missing.
+
+Identify incomplete levels honestly and prepare a gap report for Claude's future book development.
+
+### 17. Visual design direction
+
+Develop a coherent scientific visual identity.
+
+Suggested direction:
+
+- Deep graphite and midnight-blue interface elements.
+- Restrained cyan, violet and warm amber accents.
+- High-contrast, comfortable reading surfaces.
+- Elegant mathematical typography.
+- Subtle geometric and optical visual motifs.
+- Clear spacing and hierarchy.
+- Light and dark themes.
+- Responsive desktop, tablet and mobile layouts.
+
+Avoid excessive neon, decorative particle effects, unnecessary animations and visual clutter.
+
+The reading experience takes priority over decoration.
+
+Create reusable design tokens and shared components.
+
+Use restrained visual motion to communicate actual scientific relationships or interface state.
+
+### 18. Reader layout
+
+Desktop:
+
+- Persistent collapsible left navigation.
+- Central reading area with comfortable line length.
+- Contextual right-hand panel where screen width permits.
+- Chapter progress and previous/next navigation.
+- Visible evidence indicators.
+- Expandable technical explanations.
+- Related concepts and book references.
+
+Mobile:
+
+- Accessible collapsible navigation.
+- Comfortable touch controls.
+- Responsive equations and diagrams.
+- No page-level horizontal overflow.
+- Reading position preservation.
+- Clear return to the learning pathway.
+
+Use one progressive reading experience with expandable depth rather than maintaining three separate versions of every chapter.
+
+### 19. Standard educational concept structure
+
+Where appropriate, organize concept pages around:
+
+**In simple terms**
+
+A concise accessible explanation.
+
+**Why it matters**
+
+The physical or computational significance.
+
+**Established science**
+
+What existing research supports.
+
+**Explore it**
+
+A meaningful visual, interactive demonstration or conceptual exercise.
+
+**Mathematical foundation**
+
+Expandable technical details.
+
+**Physical implementation**
+
+How the concept manifests in real systems.
+
+**PhaseKeep connection**
+
+How the concept informs the project.
+
+**Evidence status**
+
+Explicit classification of established and proposed material.
+
+**Open questions**
+
+What remains unresolved.
+
+**Further reading**
+
+Original literature, book chapters and related concepts.
+
+Avoid forcing every existing historical document into this template.
+
+---
+
+# PART C: INTERACTIVE EDUCATION
+
+### 20. Interactivity is a primary design requirement
+
+The user strongly prefers exploratory learning through manipulation, visualization, experimentation and direct feedback.
+
+Build the reader so visitors can interact with scientific concepts rather than merely read descriptions.
+
+However, distinguish meaningful scientific interaction from decorative animation.
+
+Prioritize a small number of complete, accurate demonstrations over a large number of unfinished widgets.
+
+### 21. Phase 1 interactive foundations
+
+Implement functional reader interactions during the initial redesign:
+
+- Expandable technical sections.
+- Clickable learning pathway.
+- Chapter completion tracking.
+- Local bookmarks.
+- Adjustable reading size.
+- Theme selection.
+- Evidence-status filtering.
+- Accessible navigation and keyboard controls.
+- Persistent deep links.
+- Interactive concept relationships where existing content supports them.
+
+Where practical, provide local browser persistence without requiring accounts or collecting personal information.
+
+### 22. First interactive laboratory: polarization
+
+Implement a self-contained polarization demonstration.
+
+Controls:
+
+- Incident polarization angle.
+- Analyzer angle.
+- Incident intensity.
+- Optional animation controls.
+
+Visualize:
+
+- Polarization direction.
+- Analyzer orientation.
+- Relative transmitted intensity.
+- Horizontal and vertical components where appropriate.
+
+Display Malus's law:
+
+I = I₀ cos²(θ)
+
+Include numerical output and a dynamically updated graph.
+
+Explain the distinction between classical intensity and ideal single-photon measurement probabilities.
+
+Do not imply that a classical visualization is a quantum hardware experiment.
+
+### 23. Second interactive laboratory: interference
+
+Implement a simplified ideal Mach–Zehnder interferometer demonstration.
+
+Allow users to adjust relative phase.
+
+Visualize:
+
+- Input beam.
+- Beam splitters.
+- Two propagation paths.
+- Relative phase.
+- Recombination.
+- Detector output probabilities or normalized classical intensities.
+
+For a clearly stated balanced ideal convention:
+
+P₀ = cos²(φ/2)
+
+P₁ = sin²(φ/2)
+
+Verify normalization and limiting cases.
+
+Explain why interference depends on coherent amplitudes rather than merely adding independent probabilities.
+
+Include pause, reset and reduced-motion support.
+
+### 24. Future interactive laboratory roadmap
+
+Prepare reusable infrastructure for subsequent demonstrations without implementing inaccurate placeholders.
+
+Future candidates:
+
+**Quantum state explorer**
+
+Manipulate amplitudes and relative phases, observe measurement probabilities and visualize the Bloch sphere.
+
+**Tetragon encoding explorer**
+
+Explore polarization and OAM basis states, four-dimensional encoding and changes of basis.
+
+**Entanglement explorer**
+
+Compare product states, Bell states and classical mixtures through measurement correlations.
+
+**Dark-state explorer**
+
+Adjust tripod coupling amplitudes and phases, inspect the bright direction and corresponding dark-space projector.
+
+**Geometric holonomy explorer**
+
+Demonstrate parallel transport, closed trajectories and accumulated geometric transformations.
+
+Begin with an accurate classical sphere parallel-transport analogy before implementing quantum-specific holonomy.
+
+**Open-path configuration explorer**
+
+Visualize the ideal tripod example that changes encoding while accumulating relative phase.
+
+Explicitly distinguish an analytic illustration from numerical Hamiltonian evolution.
+
+**DDQT workload explorer**
+
+Compare proposed separate and combined strategies only after validated numerical results exist.
+
+Do not generate fictional performance numbers to populate demonstrations.
+
+### 25. Interactive component architecture
+
+Create a maintainable shared structure for interactive scientific components.
+
+Prefer lightweight, self-contained JavaScript, SVG and Canvas where appropriate.
+
+Avoid unnecessary framework migrations.
+
+Each component should include:
+
+- Explicit scientific assumptions.
+- Validated equations.
+- Input limits.
+- Reset behavior.
+- Accessible controls.
+- Responsive layout.
+- Reduced-motion support.
+- Evidence classification.
+- Relevant educational explanation.
+- Automated numerical checks where practical.
+
+Interactive components must not be required to access the underlying educational text.
+
+The reader should remain useful if JavaScript is unavailable.
+
+---
+
+# PART D: EVIDENCE AND KNOWLEDGE ORGANIZATION
+
+### 26. Evidence indicators
+
+Implement consistent evidence badges with textual labels and accessible visual distinctions.
+
+Preserve the existing evidence taxonomy, including:
+
+- ESTABLISHED.
+- REPORTED.
+- DERIVED.
+- SIMULATED.
+- ASSUMED.
+- PROPOSED.
+- MEASURED.
+- UNVERIFIED.
+- BLOCKED.
+
+Do not assign MEASURED status to numerical simulations.
+
+Do not classify AI-generated hand derivations as independently verified merely because multiple agents agreed.
+
+Provide explanations of what each evidence classification means.
+
+### 27. Research transparency
+
+Create clear pathways to:
+
+- Original literature.
+- Mathematical derivations.
+- Reproducible code.
+- Simulation outputs.
+- Assumptions.
+- Negative findings.
+- Independent objections.
+- Unresolved problems.
+- Historical checkpoints.
+
+Visitors should understand both what PhaseKeep is investigating and what has not been demonstrated.
+
+Preserve our guiding philosophy:
+
+“We do not know everything, and perhaps we do not yet know everything about the things we believe we understand. Even established knowledge can contain unexplored relationships, overlooked possibilities, and opportunities for discovery. PhaseKeep exists to explore those possibilities with curiosity, intellectual humility, scientific rigor, and a willingness to be proven wrong. We question not to dismiss established science, but to discover what more it may have to offer.”
+
+### 28. Future knowledge connectivity
+
+Prepare the architecture for:
+
+- Searchable glossary.
+- Clickable terminology definitions.
+- Related-concept navigation.
+- Prerequisite relationships.
+- Citation previews.
+- Book chapter cross-references.
+- Interactive concept maps.
+- Research branch exploration.
+
+Implement only the portions that can be completed and validated within this update.
+
+Do not populate relationships using speculative automated associations without review.
+
+---
+
+# PART E: IMPLEMENTATION AND VALIDATION
+
+### 29. Staged implementation
+
+Execute the update in independently validated stages.
+
+Stage A: Baseline inspection and research checkpoint consolidation.
+
+Stage B: Shared visual design system and reader navigation.
+
+Stage C: Educational content mapping and progressive learning pathway.
+
+Stage D: Core interactive reader functionality.
+
+Stage E: Polarization and interference laboratories, if completed accurately within the available implementation budget.
+
+Stage F: Accessibility, compatibility and release validation.
+
+Each stage must leave the project in a functional state.
+
+If implementation limits are reached, complete and validate the current stage rather than leaving unfinished features exposed.
+
+### 30. Frozen content requirements
+
+Preserve Edition 03 Revision H and Edition 04 unchanged.
+
+Do not rewrite the existing book series.
+
+Do not alter historical releases or silently revise original evidence.
+
+Preserve stable research identifiers, historical URLs, chapter anchors and downloadable materials.
+
+Generate a content-gap and future-writing handoff for Claude.
+
+The new reader may reorganize and cross-reference existing material without modifying frozen source editions.
+
+### 31. Site generator requirements
+
+Inspect and extend the existing generator rather than creating an unrelated parallel website.
+
+All five primary sections must participate in the build and validation system.
+
+Maintain deterministic builds.
+
+Validate internal links, anchors, navigation manifests, generated assets and references.
+
+Preserve GitHub Pages compatibility, including repository-relative paths.
+
+Avoid unnecessary external dependencies and network requirements.
+
+Ensure generated output can be reproduced from committed source files.
+
+### 32. Testing requirements
+
+Before publishing:
+
+- Run the existing build and validation commands.
+- Run all relevant regression tests.
+- Verify zero broken internal links.
+- Verify legacy reader anchors.
+- Verify frozen book integrity.
+- Verify deterministic rebuild behavior.
+- Test mobile and desktop layouts.
+- Test keyboard navigation.
+- Test light and dark themes.
+- Test local persistence.
+- Test expandable sections and navigation.
+- Verify interactive laboratory equations and boundary cases.
+- Check browser console errors.
+- Inspect actual rendered pages where browser tooling is available.
+- Confirm no unfinished controls are presented as functional.
+
+The previous 98-page count is a historical baseline, not a required final count.
+
+Zero validation errors and preserved compatibility are the requirements.
+
+### 33. Publication workflow
+
+Use a dedicated development branch and a clearly documented pull request.
+
+Separate research consolidation, reader implementation and interactive components into reviewable commits.
+
+Do not bypass existing repository safeguards.
+
+Follow the established publication workflow and disclose any checks that cannot be executed.
+
+Publish only after required validation passes and applicable approval requirements are satisfied.
+
+Do not claim live deployment success until the deployed site has actually been checked.
+
+### 34. Final deliverables
+
+Provide:
+
+1. Consolidated geometric computation research checkpoint.
+2. Updated development registry.
+3. Redesigned unified reader.
+4. Five-section navigation architecture.
+5. Twelve-level educational pathway.
+6. Working core reader interactions.
+7. Completed and validated initial interactive laboratories, where feasible.
+8. Content inventory and mapping manifest.
+9. Evidence classification integration.
+10. Claude educational writing handoff.
+11. Build and regression validation report.
+12. Before/after screenshots where available.
+13. Explicit list of deferred features and known limitations.
+14. Pull request, commit and deployment information.
+
+### 35. Final reporting
+
+Report actual work completed rather than intended work.
+
+Include:
+
+- Changed files.
+- Preserved files.
+- Research additions.
+- Reader improvements.
+- Working interactions.
+- Test commands and results.
+- Generated page and reader-entry counts.
+- Remaining limitations.
+- Scientific claims requiring verification.
+- Deployment status.
+- Recommended next development phase.
+
+Do not manufacture successful tests, numerical findings, visual inspections or publication results.
+
+### 36. Final objective
+
+PhaseKeep should become an environment where a curious person can begin with the simplest physical properties of light, manipulate those properties interactively, progress toward quantum information and geometric computation, and eventually understand the precise research questions PhaseKeep is investigating.
+
+The educational experience must remain valuable independently of whether PhaseKeep's proposed mechanisms ultimately succeed.
+
+Build for curiosity, scientific integrity, accessibility and continued exploration.
+
+Proceed with the major update.

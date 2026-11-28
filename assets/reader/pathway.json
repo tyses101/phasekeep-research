@@ -1,0 +1,14 @@
+[
+ {"title":"Light, matter and physical properties","chapters":["00b-first-words","01-light","16-lights-many-handles"],"status":"Introductory chapters available","gap":"Add a unified light–matter prerequisite lesson."},
+ {"title":"Waves, polarization, phase and interference","chapters":["01-light"],"labs":["lab-polarization","lab-interference"],"status":"Chapters and interactive labs available","gap":"Extend treatment of coherence and nonideal optical components."},
+ {"title":"Quantum states and measurement","chapters":["02-quantum-states","A4-math-refresher"],"status":"Introductory chapters available","gap":"Future state explorer; not implemented."},
+ {"title":"Qubits, ququarts and multidimensional encoding","chapters":["03-encoding-axies","04-geometric-encoding"],"status":"Introductory chapters available","gap":"Separate engineered tensor factors from mode-family labels."},
+ {"title":"Quantum relationships and entanglement","chapters":["06-two-photons","15-relationships"],"status":"Introductory chapters available","gap":"Future mixture-versus-entanglement laboratory."},
+ {"title":"Atomic structure and coherent control","chapters":["17-from-light-to-atoms","19-making-registers-talk"],"status":"Partial: atomic introduction; full control tutorial missing","gap":"Selection rules, rotating frames and STIRAP prerequisites."},
+ {"title":"Quantum memory and information protection","chapters":["08-memory-and-loss","20-when-things-go-wrong","21-checking-without-breaking-2"],"status":"Chapters available; new recoverability detail is technical","gap":"Teach flagged Kraus maps and untouched-reference tests."},
+ {"title":"Geometry, symmetry and dark subspaces","chapters":["18-four-atom-ring","hybrid-atomic-2026-11-28"],"status":"Partial: book introduction and technical checkpoint","gap":"Projectors, rank/nullity and coherent versus dissipative dark spaces."},
+ {"title":"Berry phase and holonomic computation","chapters":["geometric-computation-2026-11-28"],"status":"Partial: technical foundation; no complete beginner chapter","gap":"Accessible geometric-phase lesson and reviewed parallel-transport analogy."},
+ {"title":"Dynamic encoding geometry","chapters":["hybrid-atomic-2026-11-28","geometric-computation-2026-11-28"],"status":"Partial: working research only","gap":"Grassmannians, moving frames, endpoint maps and gauge dependence."},
+ {"title":"PhaseKeep architecture and DDQT","chapters":["10-intelligent-registers","register-of-terms","geometric-computation-2026-11-28"],"status":"Partial: historical architecture and current proposals","gap":"Teach NEO/NIO without overwriting historical DDQT or CT definitions."},
+ {"title":"Experimental research and unresolved questions","chapters":["11-experiments","22-which-machine","23-workbook-2","open-problems","reproducibility"],"status":"Research resources available; no hardware validation","gap":"Matched-control benchmark remains proposed; no fictional performance examples."}
+]

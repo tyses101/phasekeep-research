@@ -144,3 +144,16 @@ This is a naming and research-scope decision, not an architecture revision. Budd
 ## Hybrid atomic working terminology, 2026-11-28
 
 [PROPOSED] PAC (Property–Action Correlation) and PMOT (Particle-Mediated Optical Transformation) are provisional descriptors, to be reconciled with CT/QIJ rather than treated as new established mechanisms. Coupled property evolution and dynamic protected geometry are research descriptions. CQR refers to the existing Convergent Quantum Relationships classification; no new identifier is assigned. GEA and IQA remain the primary pillars. See the [dated checkpoint](checkpoints/hybrid-atomic-2026-11-28.md).
+
+
+## Geometric navigation decision — 28 November 2026
+
+GEA and IQA remain the primary pillars. [The geometric computation checkpoint](checkpoints/geometric-computation-2026-11-28.md) records DDQT-NEO (Navigation Enables Operation) and DDQT-NIO (Navigation Is Operation) as PROPOSED distinctions within Demand-Driven Quantum Threading, not new physical mechanisms. Earlier scheduling definitions remain preserved. CT retains Controlled Transformation; the new brief's Coherent Transformation expansion is an unresolved naming conflict, not a global replacement. No existing HIVE, PMOT, QIJ or other stable research identifier is renamed.
+
+The checkpoint distinguishes physical, encoding and evolution geometry; coherent driven-dark and dissipative transport remain separate investigations. A tetrapod has three dark dimensions under the ideal rank-one model; four require five lower states. The open-path council derivation remains REPORTED, and the comparative benchmark is PROPOSED / NOT EXECUTED.
+
+## QDE status decision — 28 November 2026
+
+**QDE status: Historical descriptive framework.** Retain Quantum Dimensional Environment, its identifier and original definition as the broader environment of encoded states, relationships, interactions and evolution. Prioritize established mathematical terminology in future development; this status does not erase historical usage or rewrite frozen editions.
+
+Holonomic computation is an active, established scientific foundation for the PROPOSED DDQT-NIO direction. Grassmannians describe evolving fixed-dimensional encoded subspaces. Neither concept is mathematically equivalent to QDE, and not every encoded evolution is holonomic. This is conceptual convergence, not a claim that PhaseKeep discovered either foundation or demonstrated a computational advantage. See the [checkpoint and evidence limits](checkpoints/geometric-computation-2026-11-28.md).

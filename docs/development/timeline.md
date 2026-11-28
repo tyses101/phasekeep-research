@@ -58,3 +58,8 @@ The eleven archives were packaged on 2026-11-27 between about 03:57 (V0) and 06:
 ## Hybrid atomic checkpoint, 2026-11-28
 
 [PROPOSED] [Hybrid Atomic Registers and Dynamic Protected Geometry](checkpoints/hybrid-atomic-2026-11-28.md): recovered sources, limited numerical reproduction, corrections and deferred verification. Post-Edition 04 development; books unchanged.
+
+
+## 28 November 2026 — Geometric computation checkpoint
+
+[Development consolidation](checkpoints/geometric-computation-2026-11-28.md) records established foundations, provisional DDQT-NEO/NIO, open-path hand derivation limitations and an unexecuted matched-control benchmark. Both educational editions remain unchanged. No formal release or DOI was created.
