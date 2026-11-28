@@ -1,0 +1,719 @@
+{
+  "status": "PASS",
+  "provenance": "Codex equation-derived model checks; not an external human audit or hardware measurements",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "seed": 20261128,
+  "tolerance": 1e-10,
+  "plan_sha256": "af56f375f2349a985148389bd22081d5141f161a064e2b272dae785dc64151bc",
+  "script_sha256": "de72c0a4719aeb01f668aedf05596b11314daa18c6a88267485eadf63d4b514f",
+  "A": {
+    "shots_per_preparation": 65536,
+    "confidence": 0.95,
+    "c1_probabilities": [
+      0.5,
+      0.5
+    ],
+    "c1_sample_difference": 0.0035858154296875,
+    "c1_upper_bound": 0.015149934080474986,
+    "c2_signed_means": [
+      1.0,
+      -1.0
+    ],
+    "c2_contrast": 2.0,
+    "differential_X": 0.0024787521766663602,
+    "historical_values": {
+      "C1": 0.022,
+      "C1_upper": 0.097065,
+      "C1_status": "FAIL / REPORTED / UNVERIFIED",
+      "C2_contrast": 1.621,
+      "C2_status": "REPORTED / UNVERIFIED; earlier execution did not complete"
+    }
+  },
+  "B": {
+    "Delta": 0.995,
+    "Omega": 0.09987492177719068,
+    "R": 1.0,
+    "T": 1256.6370614359173,
+    "analytic_peak_transfer": 0.009974999999999965,
+    "grid_peak": 0.009974999999999965,
+    "endpoint_transfer": 1.201671575275229e-28,
+    "relative_identity_distance": 1.7593208377983134e-13,
+    "relative_Z_trace_overlap": 1.239186531165615e-13,
+    "relative_global_phase": 3.141592653589793,
+    "logical_superposition_overlap": 1.0,
+    "spectator_superposition_overlap": 3.0044870466729397e-29,
+    "conclusion": "Relative operator is -I, not Z: global pi phase within the two-state system; relative pi phase only against a separately specified spectator."
+  },
+  "C": {
+    "cases": [
+      {
+        "phi": 0.0,
+        "theta": 0.7853981633974483,
+        "conversion": 0.4999999999999999
+      },
+      {
+        "phi": 0.0,
+        "theta": 1.5707963267948966,
+        "conversion": 0.9999999999999996
+      },
+      {
+        "phi": 1.0471975511965976,
+        "theta": 0.7853981633974483,
+        "conversion": 0.4999999999999999
+      },
+      {
+        "phi": 1.0471975511965976,
+        "theta": 1.5707963267948966,
+        "conversion": 0.9999999999999996
+      },
+      {
+        "phi": 1.5707963267948966,
+        "theta": 0.7853981633974483,
+        "conversion": 0.4999999999999999
+      },
+      {
+        "phi": 1.5707963267948966,
+        "theta": 1.5707963267948966,
+        "conversion": 0.9999999999999996
+      }
+    ],
+    "mismatched_population_return": 0.9999999999999991,
+    "mismatched_superposition_overlap": 1.092904887504204e-32,
+    "random_states": 32
+  },
+  "D": {
+    "r": 0.881373587019543,
+    "code_survival": 0.2500000000000001,
+    "leakage": 0.7499999999999999,
+    "conditional_identity_fidelity": 1.0,
+    "unconditional_identity_entanglement_overlap": 0.2500000000000001,
+    "inverse_entangled_reference_overlap": 0.9999999999999996,
+    "random_states": 32,
+    "cutoff_history": [
+      {
+        "cutoff": 8,
+        "survival": 0.24997230219685668,
+        "analytic_error": 2.7697803143267308e-05,
+        "successive_change": null,
+        "vector_error": 0.10122018614212926,
+        "boundary_population": 0.04018287670975936
+      },
+      {
+        "cutoff": 12,
+        "survival": 0.2499999575609708,
+        "analytic_error": 4.243902915201936e-08,
+        "successive_change": 2.765536411411529e-05,
+        "vector_error": 0.029760667748678197,
+        "boundary_population": 0.0035985005201706988
+      },
+      {
+        "cutoff": 20,
+        "survival": 0.2499999999999335,
+        "analytic_error": 6.644684802381562e-14,
+        "successive_change": 4.2438962705171335e-08,
+        "vector_error": 0.0023176096639345354,
+        "boundary_population": 2.261020783946513e-05
+      },
+      {
+        "cutoff": 32,
+        "survival": 0.2500000000000001,
+        "analytic_error": 1.6653345369377348e-16,
+        "successive_change": 6.661338147750939e-14,
+        "vector_error": 4.483784553966201e-05,
+        "boundary_population": 8.659507623039979e-09
+      },
+      {
+        "cutoff": 48,
+        "survival": 0.2500000000000009,
+        "analytic_error": 9.43689570931383e-16,
+        "successive_change": 7.771561172376096e-16,
+        "vector_error": 2.118786282634339e-07,
+        "boundary_population": 1.96051459169475e-13
+      },
+      {
+        "cutoff": 64,
+        "survival": 0.24999999999999928,
+        "analytic_error": 6.661338147750939e-16,
+        "successive_change": 1.609823385706477e-15,
+        "vector_error": 9.496757106490864e-10,
+        "boundary_population": 3.967057130769974e-18
+      },
+      {
+        "cutoff": 96,
+        "survival": 0.2500000000000001,
+        "analytic_error": 1.6653345369377348e-16,
+        "successive_change": 8.326672684688674e-16,
+        "vector_error": 1.7674666085991365e-14,
+        "boundary_population": 1.3788610718844019e-27
+      }
+    ],
+    "scope": "Effective closed two-mode squeezing, no environmental loss. Number-difference sectors are exactly invariant in this model only."
+  },
+  "checks": [
+    {
+      "name": "A differential logical Rz",
+      "value": 0.0,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A exchange exponential cross-check",
+      "value": 3.554447978966673e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A C1 confidence upper bound",
+      "value": 0.015149934080474986,
+      "limit": 0.08,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A C2 positive signed lower bound",
+      "value": 0.9884358813492126,
+      "limit": 0.55,
+      "comparison": "min",
+      "passed": true
+    },
+    {
+      "name": "A C2 negative signed upper bound",
+      "value": -0.9884358813492126,
+      "limit": -0.55,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A independent X reversal 0",
+      "value": 1.1102230246251565e-15,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A independent X reversal 1",
+      "value": 1.1102230246251565e-15,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A collective delay preserves code coherence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A differential coherence analytic decay",
+      "value": 8.673617379884035e-19,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A differential destroys X contrast",
+      "value": 0.0024787521766663602,
+      "limit": 0.01,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A outside-code collective positive control",
+      "value": 0.4987606239116667,
+      "limit": 0.4,
+      "comparison": "min",
+      "passed": true
+    },
+    {
+      "name": "A trace collective",
+      "value": 6.684427777288335e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A positivity collective",
+      "value": 0.0,
+      "limit": -1e-10,
+      "comparison": "min",
+      "passed": true
+    },
+    {
+      "name": "A Hermiticity collective",
+      "value": 1.9229626863835638e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A semigroup convergence collective",
+      "value": 1.6653345369377348e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A protected-sector leakage collective",
+      "value": 6.684427777288335e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A trace collective",
+      "value": 6.684427777288335e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A positivity collective",
+      "value": 0.0,
+      "limit": -1e-10,
+      "comparison": "min",
+      "passed": true
+    },
+    {
+      "name": "A Hermiticity collective",
+      "value": 1.9229626863835638e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A semigroup convergence collective",
+      "value": 1.6653345369377348e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A protected-sector leakage collective",
+      "value": 6.684427777288335e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A trace collective",
+      "value": 2.220446049250313e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A positivity collective",
+      "value": 0.0,
+      "limit": -1e-10,
+      "comparison": "min",
+      "passed": true
+    },
+    {
+      "name": "A Hermiticity collective",
+      "value": 0.0,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A semigroup convergence collective",
+      "value": 0.0,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A trace differential",
+      "value": 3.996861709950173e-15,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A positivity differential",
+      "value": 0.0,
+      "limit": -1e-10,
+      "comparison": "min",
+      "passed": true
+    },
+    {
+      "name": "A Hermiticity differential",
+      "value": 4.4532078208985843e-17,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A semigroup convergence differential",
+      "value": 1.5975710733815102e-17,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A protected-sector leakage differential",
+      "value": 3.996861709950173e-15,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A trace differential",
+      "value": 3.996861709950173e-15,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A positivity differential",
+      "value": 0.0,
+      "limit": -1e-10,
+      "comparison": "min",
+      "passed": true
+    },
+    {
+      "name": "A Hermiticity differential",
+      "value": 4.4532078208985843e-17,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A semigroup convergence differential",
+      "value": 1.5975710733815102e-17,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A protected-sector leakage differential",
+      "value": 3.996861709950173e-15,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A trace differential",
+      "value": 2.220446049250313e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A positivity differential",
+      "value": 0.0,
+      "limit": -1e-10,
+      "comparison": "min",
+      "passed": true
+    },
+    {
+      "name": "A Hermiticity differential",
+      "value": 0.0,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "A semigroup convergence differential",
+      "value": 0.0,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "B driven endpoint identity",
+      "value": 1.5522166072188038e-13,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "B reference-relative minus identity",
+      "value": 1.7593208377983134e-13,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "B peak transfer",
+      "value": 3.469446951953614e-17,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "B endpoint transfer",
+      "value": 1.201671575275229e-28,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "B superposition preserved",
+      "value": 0.0,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "B spectator reference orthogonality",
+      "value": 3.0044870466729397e-29,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C independent intermediate target",
+      "value": 2.220446049250313e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C conversion probability",
+      "value": 2.220446049250313e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C arbitrary-state inverse",
+      "value": 2.7511642410880956e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C reference-entangled target",
+      "value": 0.0,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C independent intermediate target",
+      "value": 3.1560822113208575e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C conversion probability",
+      "value": 4.440892098500626e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C arbitrary-state inverse",
+      "value": 5.304510956487649e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C reference-entangled target",
+      "value": 4.440892098500626e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C independent intermediate target",
+      "value": 2.735121746363756e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C conversion probability",
+      "value": 2.220446049250313e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C arbitrary-state inverse",
+      "value": 2.7336071744532853e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C reference-entangled target",
+      "value": 0.0,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C independent intermediate target",
+      "value": 3.228612325345991e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C conversion probability",
+      "value": 4.440892098500626e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C arbitrary-state inverse",
+      "value": 4.949528148480988e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C reference-entangled target",
+      "value": 4.440892098500626e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C independent intermediate target",
+      "value": 2.3033281579698516e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C conversion probability",
+      "value": 2.220446049250313e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C arbitrary-state inverse",
+      "value": 2.7230185981536845e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C reference-entangled target",
+      "value": 0.0,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C independent intermediate target",
+      "value": 3.272725899910789e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C conversion probability",
+      "value": 4.440892098500626e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C arbitrary-state inverse",
+      "value": 5.23691153334427e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C reference-entangled target",
+      "value": 4.440892098500626e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C mismatched population return",
+      "value": 8.881784197001252e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C mismatched phase failure",
+      "value": 1.092904887504204e-32,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "C inactive intermediate port rejected",
+      "value": 1.9999999999999996,
+      "limit": 1.0,
+      "comparison": "min",
+      "passed": true
+    },
+    {
+      "name": "D cutoff convergence streak",
+      "value": 4.0,
+      "limit": 2,
+      "comparison": "min",
+      "passed": true
+    },
+    {
+      "name": "D survival prediction",
+      "value": 1.6653345369377348e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "D full-vector convergence",
+      "value": 1.7674666085991365e-14,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "D boundary population",
+      "value": 1.3788610718844019e-27,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "D conditional identity fidelity",
+      "value": 0.0,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "D full inverse vector",
+      "value": 1.7098326786120514e-15,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "D arbitrary-state inverse",
+      "value": 1.7178937050002476e-15,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    },
+    {
+      "name": "D untouched-reference inverse",
+      "value": 4.440892098500626e-16,
+      "limit": 1e-10,
+      "comparison": "max",
+      "passed": true
+    }
+  ],
+  "deferred": [
+    "E full versus effective driven dynamics",
+    "F three-spin numerical fixture"
+  ]
+}
